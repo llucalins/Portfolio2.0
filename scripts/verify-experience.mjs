@@ -78,7 +78,7 @@ async function verifyVisualContract(page, route) {
       };
     });
   }, route);
-  assert.deepEqual(entries.map((entry) => entry.count), [4, 2, 1], `${route}: all experiences must use responsibility lists`);
+  assert.deepEqual(entries.map((entry) => entry.count), [4, 3, 1], `${route}: all experiences must use responsibility lists`);
   for (const entry of entries) {
     assert.equal(entry.redundantParagraphs, 0, `${route}/${entry.id}: duplicated responsibility paragraph`);
     assert.deepEqual(entry.signature, entries[0].signature, `${route}/${entry.id}: inconsistent experience styling`);

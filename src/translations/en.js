@@ -74,7 +74,7 @@ export const en = {
       'Built mobile screens, components, and features with React Native for Android and iOS.',
       'Collaborated on architecture definition and system structuring; used Git and Docker, investigated failures, fixed bugs, and produced technical documentation.'
     ],
-    monteSinaiContribution: 'Responsive frontend with components and animations, WhatsApp and Google Maps integration, static export, and S3/CloudFront hosting. Deployment automation with AWS CLI.',
+    monteSinaiContribution: 'Delivered an institutional application to the client in production in 2026 with Next.js, React, TypeScript, GSAP, WhatsApp, and Google Maps; static export, S3/CloudFront/IAM hosting, and deployment via AWS CLI.',
     vmaisContribution: 'Built React/Vite site components and implemented security hardening and CI checks in a collaborative project with a Java/Spring Boot backend.',
     schedulingContribution: 'In a system with 23 HTTP operations, I implemented a service catalog, availability, transactional and idempotent booking confirmation, code-based tracking, and PostgreSQL persistence.',
     growContribution: 'Integrated Ollama for contextual chat using plant history and Open-Meteo weather data in a Java/Spring Boot API backed by PostgreSQL.',

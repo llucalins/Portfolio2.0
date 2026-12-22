@@ -19,8 +19,8 @@ export const selectedWork = [
     demoUrl: 'https://d24we0nttwbgey.cloudfront.net',
     title: 'Memorial Monte Sinai',
     description: {
-      pt: 'Aplicação web institucional com Next.js, React e TypeScript, estruturada em componentes reutilizáveis, interfaces responsivas e animações com GSAP. Integração com WhatsApp e Google Maps, exportação estática e hospedagem em Amazon S3 com distribuição por CloudFront. Automação de deploy com AWS CLI.',
-      en: 'Institutional web application built with Next.js, React, and TypeScript, using reusable components, responsive interfaces, and GSAP animations. Integration with WhatsApp and Google Maps, static export, and Amazon S3 hosting with CloudFront distribution. Deployment automation implemented with AWS CLI.'
+      pt: 'Desenvolvimento e implantação de aplicação web institucional utilizando Next.js, React e TypeScript, com interfaces responsivas, animações com GSAP e integrações com WhatsApp e Google Maps. Configuração da infraestrutura de hospedagem na AWS utilizando Amazon S3, CloudFront e IAM, com exportação estática e automação do processo de deploy via AWS CLI. Aplicação publicada em produção e entregue ao cliente.',
+      en: 'Developed and deployed an institutional web application using Next.js, React, and TypeScript, with responsive interfaces, GSAP animations, and WhatsApp and Google Maps integrations. Configured AWS hosting infrastructure with Amazon S3, CloudFront, and IAM, using static export and AWS CLI to automate deployment. The application was published in production and delivered to the client in 2026.'
     },
     stack: ['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS', 'GSAP', 'React Bits', 'Amazon S3', 'Amazon CloudFront', 'AWS IAM', 'AWS CLI']
   },
