@@ -32,7 +32,10 @@ try {
     assert.deepEqual(await document.locator('.document-independent [data-project-id]').evaluateAll((nodes) => nodes.map((node) => node.dataset.projectId)), ['vmais-comunicacao', 'memorial-monte-sinai']);
     assert.deepEqual(await document.locator('.document-projects [data-project-id]').evaluateAll((nodes) => nodes.map((node) => node.dataset.projectId)), ['sistema-agendamento', 'grow-ai', 'info-dbeta']);
     assert.equal(await document.locator('.document-independent .document-period').count(), 0, 'Do not invent an activity period');
-    assert.equal(await document.locator('[data-project-id="memorial-monte-sinai"] h3 a').getAttribute('href'), 'https://d24we0nttwbgey.cloudfront.net');
+    assert.equal(
+      await document.locator('[data-project-id="memorial-monte-sinai"] h3 a').getAttribute('href'),
+      selectedWork.find((project) => project.id === 'memorial-monte-sinai').demoUrl
+    );
     assert.ok((await document.locator('[data-project-id="memorial-monte-sinai"]').innerText()).includes('AWS CLI'));
     assert.equal(await document.locator('.document-projects .document-entry').count(), 0, 'Projects must remain separate from employment');
     assert.equal(await document.locator('[data-project-id]').count(), 5);

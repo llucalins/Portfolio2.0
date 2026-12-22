@@ -18,7 +18,7 @@ assert.deepEqual(sorted(groups.independent.map((project) => project.id)), sorted
 assert.deepEqual(sorted(groups.unclassified.map((project) => project.id)), sorted(other));
 assert.equal(new Set(selectedWork.map((project) => project.id)).size, selectedWork.length);
 assert.equal(selectedWork.find((project) => project.id === 'info-dbeta').demoUrl, 'https://info-d-beta.vercel.app');
-assert.equal(selectedWork.find((project) => project.id === 'memorial-monte-sinai').demoUrl, 'https://d24we0nttwbgey.cloudfront.net');
+assert.equal(selectedWork.find((project) => project.id === 'memorial-monte-sinai').demoUrl, 'https://cemiteriomontesinai.com.br/');
 for (const id of organizations) assert.equal(selectedWork.find((project) => project.id === id).repositoryUrl, undefined, 'Do not invent a public organizational repository');
 assert.equal(pt.profile.title, 'Desenvolvedor Full Stack | TypeScript e Integração de IA');
 assert.equal(en.profile.title, 'Full Stack Developer | TypeScript & AI Integration');
@@ -78,7 +78,7 @@ async function verifyVisualContract(page, route) {
       };
     });
   }, route);
-  assert.deepEqual(entries.map((entry) => entry.count), [4, 2, 1], `${route}: all experiences must use responsibility lists`);
+  assert.deepEqual(entries.map((entry) => entry.count), [4, 3, 1], `${route}: all experiences must use responsibility lists`);
   for (const entry of entries) {
     assert.equal(entry.redundantParagraphs, 0, `${route}/${entry.id}: duplicated responsibility paragraph`);
     assert.deepEqual(entry.signature, entries[0].signature, `${route}/${entry.id}: inconsistent experience styling`);
@@ -181,7 +181,7 @@ try {
       assert.deepEqual(sorted(await page.locator(`[aria-labelledby="${heading}"] [data-project-id]`).evaluateAll((nodes) => nodes.map((node) => node.dataset.projectId))), sorted(ids));
     }
     for (const project of selectedWork) assert.equal(await page.locator(`.resume-shell [data-project-id="${project.id}"]`).count(), 1);
-    assert.equal(await page.locator('.resume-shell [data-project-id="memorial-monte-sinai"] a').getAttribute('href'), 'https://d24we0nttwbgey.cloudfront.net');
+    assert.equal(await page.locator('.resume-shell [data-project-id="memorial-monte-sinai"] a').getAttribute('href'), 'https://cemiteriomontesinai.com.br/');
     assert.deepEqual(await page.locator('.resume-skill-group h3').allTextContents(), professionalProfile.skillCategories.map((category) => copy.skills[category.titleKey.split('.').pop()]));
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     await page.locator('[aria-labelledby="resume-independent-title"]').screenshot({ style: '.header, .skip-link { visibility: hidden; }', path: `/tmp/portfolio-organization-review/resume-${language}-${mobile ? 'mobile' : 'desktop'}-independent.png` });

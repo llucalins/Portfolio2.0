@@ -4,7 +4,7 @@ Portfólio pessoal em React para apresentar trajetória profissional, trabalhos 
 
 ## Executar localmente
 
-Use Node.js **24 LTS** e npm. O `package.json` ainda fixa Node.js 20.19.4 na configuração Volta, uma pendência de manutenção: [Node.js 20 está fora de suporte](https://nodejs.org/en/about/previous-releases). Confira `node --version` antes de instalar as dependências. Se usar Volta, selecione Node 24 explicitamente nos comandos npm, por exemplo, `volta run --node 24 npm ci`, até que o pin seja atualizado.
+Use Node.js **24 LTS** e npm. A configuração Volta em `package.json` fixa Node.js 24.22.0.
 
 ```bash
 git clone https://github.com/llucalins/Portfolio2.0.git
@@ -30,7 +30,7 @@ Os dados dos projetos são locais. Quando disponível, a API pública do GitHub 
 
 ## Stack e organização
 
-React 18, JavaScript, React Router 6, Vite 8, CSS, React Icons e OGL. Playwright é usado pelos scripts de verificação e geração de PDF.
+React 18, JavaScript, React Router 7, Vite 8, CSS, React Icons e OGL. Playwright é usado pelos scripts de verificação e geração de PDF.
 
 | Arquivo ou diretório | Responsabilidade |
 | --- | --- |

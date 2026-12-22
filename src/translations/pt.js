@@ -73,7 +73,7 @@ export const pt = {
       'Desenvolvi telas, componentes e funcionalidades mobile com React Native para Android e iOS.',
       'Colaborei na definição da arquitetura e estruturação de sistemas; usei Git e Docker, investiguei falhas, corrigi bugs e produzi documentação técnica.'
     ],
-    monteSinaiContribution: 'Frontend responsivo com componentes e animações, integração com WhatsApp e Google Maps, exportação estática e hospedagem S3/CloudFront. Automação de deploy com AWS CLI.',
+    monteSinaiContribution: 'Entreguei ao cliente em produção, em 2026, aplicação institucional com Next.js, React, TypeScript, GSAP, WhatsApp e Google Maps; exportação estática, hospedagem S3/CloudFront/IAM e deploy via AWS CLI.',
     vmaisContribution: 'Desenvolvi componentes React/Vite para o site e implementei reforços de segurança e verificações de CI em um projeto colaborativo com backend Java/Spring Boot.',
     schedulingContribution: 'Em um sistema com 23 operações HTTP, implementei catálogo, disponibilidade, confirmação de reservas transacional e idempotente, acompanhamento por código e persistência PostgreSQL.',
     growContribution: 'Integrei Ollama para chat contextual com histórico da planta e dados climáticos da Open-Meteo em uma API Java/Spring Boot com PostgreSQL.',
