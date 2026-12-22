@@ -16,7 +16,7 @@ export const selectedWork = [
     resume: { contributionKey: 'resumePdf.monteSinaiContribution', technologies: ['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS', 'Amazon S3', 'Amazon CloudFront', 'AWS CLI'] },
     kind: 'primary',
     engagement: 'freelance',
-    demoUrl: 'https://d24we0nttwbgey.cloudfront.net',
+    demoUrl: 'https://cemiteriomontesinai.com.br/',
     title: 'Memorial Monte Sinai',
     description: {
       pt: 'Desenvolvimento e implantação de aplicação web institucional utilizando Next.js, React e TypeScript, com interfaces responsivas, animações com GSAP e integrações com WhatsApp e Google Maps. Configuração da infraestrutura de hospedagem na AWS utilizando Amazon S3, CloudFront e IAM, com exportação estática e automação do processo de deploy via AWS CLI. Aplicação publicada em produção e entregue ao cliente.',
